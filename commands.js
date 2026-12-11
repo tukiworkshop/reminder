@@ -1,5 +1,4 @@
-// Smart Alerts: warn before sending to a specific recipient.
-// The address is stored as a SHA-256 hash so it isn't readable in the source.
+
 const TARGET_HASH = "b6634bbae0b28896cbf6825daeb69782279bb2cf1ea228cf20a251a683785080";
 const REMINDER_TEXT = "⚠️ REMINDER: Remove revision numbers";
 
